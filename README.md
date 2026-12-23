@@ -1,1 +1,1 @@
-##This is a project where i would be working and updating notes on my project##
+*This is a project where i would be working and updating notes on my project*
